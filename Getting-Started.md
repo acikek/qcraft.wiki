@@ -15,4 +15,15 @@ A **qBlock** is a block that changes state depending on some sort of observation
 
 An **observation** is performed when a qBlock comes into a player's view. If the qBlock comes into another player's view when it is already observed, it retains the original observation. A qBlock is **unobserved** only when *no players* have it in their view.
 
+Both types of qBlocks are crafted in the same way but with different essences. Place the required essence in the *center* of the crafting inventory. The essence then needs to be surrounded by block items. The block's position in the recipe dictates the face for observation, like so:
+
+(show image)
+
+- The central item *must* be a valid Essence.
+- The surrounding items *must* be block items; that is, they can be placed as blocks in the world.
+  - Empty slots count as air blocks, which are valid in the crafting recipe. However, the recipe needs at least one non-air block to resolve successfully.
+  - The recipe does not accept other qBlocks.
+- Filling any slots other than the ones demonstrated above will cause the recipe to fail.
+
+
 ### Observer-Dependent Blocks (ODBs)
