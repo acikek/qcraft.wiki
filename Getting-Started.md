@@ -25,5 +25,17 @@ Both types of qBlocks are crafted in the same way but with different essences. P
   - The recipe does not accept other qBlocks.
 - Filling any slots other than the ones demonstrated above will cause the recipe to fail.
 
-
 ### Observer-Dependent Blocks (ODBs)
+
+When observed, ODBs resolve to the **face** the player is looking at.
+
+(show example and explain)
+
+### Quantum Blocks (QBs)
+
+When observed, QBs resolve to the **axis** the player is looking that. They then choose one of the axis's faces at random.
+
+(show example and explain)
+
+### Behaviors
+
