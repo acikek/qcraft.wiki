@@ -39,3 +39,7 @@ When observed, QBs resolve to the **axis** the player is looking that. They then
 
 ### Behaviors
 
+You can achieve several behaviors by using qBlocks, including:
+- **Phasing**: by leaving spaces empty in the crafting recipe, the corresponding faces will resolve to air when observed. This results in a location that is permeable and invisible from one side yet solid from another.
+- **Chameleon**: when a qBlock resolves one of its faces, the entire block state at that location changes; it actually becomes the block. This means that resolved states contain all properties of the original block, which can lead to some interesting mechanics both in vanilla Minecraft and with other mods.
+- **Randomness**: since QBs resolve randomly between two faces, they can be used for boolean randomness. For example, combined with the Chameleon behavior, you could randomly power a redstone circuit when an observation occurs.
