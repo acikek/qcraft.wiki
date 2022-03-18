@@ -15,4 +15,20 @@ The pylon base blocks must be special ODBs that depend on the cardinal direction
 <img align="left" src=https://user-images.githubusercontent.com/26909391/158041729-e34134bd-d558-47a5-b348-c71ad5d7690a.png width="300">
 
 The pylons can then be extended upwards with regular obsidian blocks, but they must be the same height. The pylon bases count as a height of 1, so it's technically optional. There is no limit on pylon height.
- 
+
+You can right-click the Quantum Computer to bring up the GUI. If anything goes wrong and prevents you from initiating the process, the GUI will display an error at the top with a "warning" indicator. If you've set the first station up correctly, you should still see an error, but it shouldn't say "Incomplete pylon system."
+
+img of both stations
+
+## Possible Failures
+
+- **No frequency detected.** You didn't entangle the Quantum Computer before placing it down.
+- **Incomplete pylon system.** The Quantum Computer didn't detect the proper pylon bases. 
+  - Make sure you've crafted the right ODBs. Hovering over them in your inventory will show you what each face represents.
+  - Check if you've placed them on an exact cardinal direction and at most 8 blocks away from the Quantum Computer.
+  - Ensure that the ODBs are in their designated positions. Stand on top of the QC and look around; all the bases should resolve to Gold Blocks.
+- **Entangled counterpart not found.** You didn't create the other station.
+- **Entangled counterpart is errored.** The other station has errors that don't pertain to both stations, such as misaligned heights or an incomplete pylon system.
+- **Misaligned pylon heights.** The pylon heights at the initiating station are different.
+- **Pylon distances with counterpart differ.** The distance between the QC and one or more pylon bases differ across stations; for example, if one station's North pylon was 5 blocks away and the other station's was 4 blocks away.
+- **Pylon heights with counterpart differ.** Self-explanatory, but one thing to remember: the pylon heights depend on *relative* y-values, so you can't have a station 2 blocks above its counterpart and have the absolute y-heights of the pylons be the same: they'd need to be 2 blocks higher.
