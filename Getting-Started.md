@@ -17,7 +17,9 @@ An **observation** is performed when a qBlock comes into a player's view. If the
 
 Both types of qBlocks are crafted in the same way but with different essences. Place the required essence in the *center* of the crafting inventory. The essence then needs to be surrounded by block items. The block's position in the recipe dictates the face for observation, like so:
 
-(show image)
+![qblock_recipe](https://user-images.githubusercontent.com/26909391/159138244-74a0750a-941d-4134-9456-3cc9841dc011.png)
+
+`U` is Up, `N` is North, etc.
 
 - The central item *must* be a valid Essence.
 - The surrounding items *must* be block items; that is, they can be placed as blocks in the world.
@@ -46,4 +48,4 @@ You can achieve several behaviors by using qBlocks, including:
 
 There are also a few limitations to note:
 - qBlocks can be moved by pistons, and blocks that can fall, such as sand and gravel, will do so. However, these processes will remove the qBlock and leave behind the resolved block.
-  - Any process that allows resolved qBlocks to turn into another block will cause the qBlock to be removed: for example, if a qBlock resolves into some wheat seeds, and those seeds grow into another state. The seeds would continue to grow in the qBlock's absence.
+  - Any process that allows resolved qBlocks to turn into **another block** will cause the qBlock to be removed: for example, if an ice block melts into water. Modifying blockstates does **not** remove the qBlock! If a qBlock resolved as a redstone lamp is powered, the qBlock will remain.
