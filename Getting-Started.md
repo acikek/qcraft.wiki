@@ -29,15 +29,24 @@ Both types of qBlocks are crafted in the same way but with different essences. P
 
 ### Observer-Dependent Blocks (ODBs)
 
-When observed, ODBs resolve to the **face** the player is looking at.
+When observed, ODBs resolve to the **face** the player is looking at. Below is an example recipe:
 
-(show example and explain)
+<img src="https://user-images.githubusercontent.com/26909391/159138562-b035a3c5-57fc-4593-be07-209c60f3430a.png" width="800" />
+
+When a player looks at the North face, the block will resolve to Granite. If they then unobserve and then look at the West face, the block will resolve to Andesite. These two behaviors are guaranteed for this block, and the same rule applies for every face on an ODB.
+
+<img src="https://user-images.githubusercontent.com/26909391/159138755-79594f23-9796-490a-8799-6831f8a98be5.gif" width="500" />
 
 ### Quantum Blocks (QBs)
 
-When observed, QBs resolve to the **axis** the player is looking that. They then choose one of the axis's faces at random.
+When observed, QBs resolve to the **axis** the player is looking that. They then choose one of the axis's faces at random. Below is an example recipe:
 
-(show example and explain)
+<img src="https://user-images.githubusercontent.com/26909391/159138891-9734b8fc-a07a-4bc8-80de-b53935134f4c.png" width="800" />
+
+All of this QB's axes are configured identically. On any given axis, this QB will resolve to either a Block of Diamond or Bedrock.
+
+<img src="https://user-images.githubusercontent.com/26909391/159139033-0a6f272b-72be-441b-b030-64b20efc43b4.gif" width="500" />
+
 
 ### Behaviors
 
