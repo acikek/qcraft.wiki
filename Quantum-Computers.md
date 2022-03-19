@@ -20,6 +20,8 @@ You can right-click the Quantum Computer to bring up the GUI. If anything goes w
 
 img of both stations
 
+You now must recreate the same pylon setup with the other entangled Quantum Computer in a different location. It's recommended to place the other station completely outside of the boundaries of the first one; it's technically possible to intertwine the boundaries, but that would break after the first teleportation.
+
 ## Possible Failures
 
 - **No frequency detected.** You didn't entangle the Quantum Computer before placing it down.
