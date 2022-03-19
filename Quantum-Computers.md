@@ -18,9 +18,13 @@ The pylons can then be extended upwards with regular obsidian blocks, but they m
 
 You can right-click the Quantum Computer to bring up the GUI. If anything goes wrong and prevents you from initiating the process, the GUI will display an error at the top with a "warning" indicator. If you've set the first station up correctly, you should still see an error, but it shouldn't say "Incomplete pylon system."
 
-img of both stations
+<img align="right" src="https://user-images.githubusercontent.com/26909391/159139307-f8762a9e-7bd4-4884-bef8-6247becd0949.png" width="300">
 
 You now must recreate the same pylon setup with the other entangled Quantum Computer in a different location. It's recommended to place the other station completely outside of the boundaries of the first one; it's technically possible to intertwine the boundaries, but that would break after the first teleportation.
+
+At this point, if you have any errors, see the [Possible Failures](#Possible-Failures) section. If not, build something in one of the pylon areas. To initiate the teleportation, you need to provide a Coolant Cell to the starting station's QC. Then, press "Energize."
+
+<img src="https://user-images.githubusercontent.com/26909391/159139554-3a27b07b-4c04-43b1-adfd-0e2a74208e4a.gif" />
 
 ## Possible Failures
 
